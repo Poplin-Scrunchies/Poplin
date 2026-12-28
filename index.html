@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Poplin | Scrunchies por mayor desde 20 unidades</title>
+<title>Poplin | Scrunchies y Colitas de Pelo para Mujer</title>
 <meta name="claude:search" content="Tienda online mayorista de scrunchies con catálogo filtrable por categoría, precios por cantidad y carrito que arma el pedido para enviarlo por WhatsApp. Estética rosa y bordó con fotos de producto. Parecida a una tienda de e-commerce o catálogo mayorista.">
-<meta name="description" content="Scrunchies Poplin por mayor. Compra mínima de 20 unidades surtidas, envíos a todo el país por Correo Argentino y Andreani. Pedí por WhatsApp.">
+<meta name="description" content="Descubrí Poplin, tu tienda de scrunchies y colitas de pelo para mujer. Encontrá accesorios para el cabello, diseños originales y colitas para todos los estilos.">
+<link rel="canonical" href="https://poplin.com.ar/">
 <meta name="theme-color" content="#762b46">
 <!-- Vista previa al compartir el link por WhatsApp, Instagram y Facebook -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Poplin | Scrunchies por mayor">
-<meta property="og:description" content="94 modelos. Compra mínima de 20 unidades surtidas. Envíos a todo el país.">
-<meta property="og:image" content="https://poplin-scrunchies.pablosoro.chatgpt.site/img/poplin-portada-crema.webp">
-<meta property="og:url" content="https://poplin-scrunchies.pablosoro.chatgpt.site/">
+<meta property="og:title" content="Poplin | Scrunchies y Colitas de Pelo para Mujer">
+<meta property="og:description" content="Descubrí Poplin, tu tienda de scrunchies y colitas de pelo para mujer. Encontrá accesorios para el cabello, diseños originales y colitas para todos los estilos.">
+<meta property="og:image" content="https://poplin.com.ar/portada.webp">
+<meta property="og:url" content="https://poplin.com.ar/">
 <meta property="og:locale" content="es_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23762b46'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-style='italic' font-size='34' fill='%23fff' text-anchor='middle'%3Ep%3C/text%3E%3C/svg%3E">
 <style>
@@ -96,7 +97,8 @@ header nav a:hover{color:var(--wine);text-decoration:underline}
 <section class="hero" aria-labelledby="titulo">
   <img id="portada" alt="Scrunchies Poplin de distintos modelos sobre fondo crema" width="1774" height="887">
   <div class="hero-txt">
-    <h1 id="titulo">Scrunchies por mayor para tu negocio</h1>
+    <h1 id="titulo">Poplin – Scrunchies y colitas de pelo para mujer</h1>
+    <p>En Poplin encontrarás scrunchies y colitas de pelo para mujer, con diseños pensados para darle estilo a tu cabello en cualquier ocasión. Descubrí nuestros accesorios y elegí tus favoritos.</p>
     <p id="hero-sub">94 modelos hechos a mano. Armá tu surtido desde 20 unidades y recibilo en todo el país.</p>
     <div class="acciones">
       <a class="btn" href="#catalogo">Ver catálogo</a>
@@ -190,7 +192,7 @@ header nav a:hover{color:var(--wine);text-decoration:underline}
 </style>
 <section class="catalogo wrap" id="catalogo" aria-labelledby="t-cat">
   <div class="cabecera">
-    <h2 id="t-cat">Elegí tus scrunchies</h2>
+    <h2 id="t-cat">Elegí tus scrunchies y colas de pelo</h2>
   </div>
   <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
   <div class="filtros">
@@ -500,8 +502,8 @@ document.body.classList.add(MAY ? 'modo-mayorista' : 'modo-minorista');
 if (MAY) {
   $('modo-txt').innerHTML = '<b>Precios mayoristas</b> · Mínimo ' + MINIMO + ' unidades surtidas · En cada modelo ves el precio de venta sugerido';
 } else {
-  document.title = 'Poplin | Scrunchies hechos a mano, por unidad o por mayor';
-  $('titulo').textContent = 'Scrunchies hechos a mano';
+  document.title = 'Poplin | Scrunchies y Colitas de Pelo para Mujer';
+  $('titulo').textContent = 'Poplin – Scrunchies y colitas de pelo para mujer';
   $('hero-sub').textContent = productos.length + ' modelos. Comprá por unidad o en pack x' + PACK.cant + ' con ' + PACK.desc + '% off, y recibilo en todo el país.';
   $('vent-1').innerHTML = '<b>Desde 1</b>unidad, o en pack x' + PACK.cant + ' con ' + PACK.desc + '% off';
   $('modo-txt').innerHTML = '¿Tenés un negocio o revendés? <b>Comprá por mayor desde ' + MINIMO + ' unidades.</b>';
